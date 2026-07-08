@@ -1,0 +1,20 @@
+{
+  "name": "custom-linter",
+  "version": "1.0.0",
+  "description": "🔍 Custom JavaScript/TypeScript linter with configurable rules for naming, structure, and code quality",
+  "main": "index.js",
+  "bin": {
+    "clint": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "lint": "node index.js src/"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "keywords": ["linter", "javascript", "typescript", "code-quality", "cli"],
+  "author": "Nyox",
+  "license": "MIT"
+}
